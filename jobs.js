@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-02T03:40:00+05:30",
- "previousScanAt": "2026-12-01T01:10:00+05:30",
+ "scannedAt": "2026-12-02T04:59:00+05:30",
+ "previousScanAt": "2026-12-02T03:40:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -216,6 +216,21 @@ window.RADAR = {
    "domain": "Media",
    "url": "https://in.linkedin.com/jobs/view/product-designer-at-recrew-ai-4496585901",
    "note": "",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Spur",
+   "portal": "LinkedIn",
+   "city": "Gurgaon",
+   "posted": "2026-12-01",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "E-commerce",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-spur-4494885819",
+   "note": "In office, needs coding",
    "firstSeen": "2026-12-02"
   },
   {
@@ -474,6 +489,21 @@ window.RADAR = {
    "firstSeen": "2026-12-02"
   },
   {
+   "title": "UI/UX Designer",
+   "company": "algoleap",
+   "portal": "LinkedIn",
+   "city": "Hyderabad",
+   "posted": "2026-11-30",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-algoleap-4494542008",
+   "note": "",
+   "firstSeen": "2026-12-02"
+  },
+  {
    "title": "Staff Product Designer",
    "company": "ServiceTitan",
    "portal": "LinkedIn",
@@ -577,6 +607,21 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-yulu-4496053248",
    "note": "",
    "firstSeen": "2026-11-29"
+  },
+  {
+   "title": "Senior Interaction Designer",
+   "company": "NVIDIA",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-11-28",
+   "exp": "8+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "Gaming",
+   "url": "https://in.linkedin.com/jobs/view/senior-interaction-designer-at-nvidia-4479636836",
+   "note": "",
+   "firstSeen": "2026-11-06"
   },
   {
    "title": "Product Design / Product Engineer/ Specialist",
@@ -1087,6 +1132,36 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/senior-ux-engineer-ui-designer-at-qualcomm-4494922867",
    "note": "Hybrid, needs coding",
    "firstSeen": "2026-11-26"
+  },
+  {
+   "title": "UI/UX Designer",
+   "company": "Deloitte",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-11-25",
+   "exp": "2-4 yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "Consulting",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-deloitte-4493416640",
+   "note": "",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "title": "UI/UX Designer",
+   "company": "CredxHire",
+   "portal": "Wellfound",
+   "city": "Hyderabad",
+   "posted": "2026-11-25",
+   "exp": "1 yr",
+   "payMinL": 3,
+   "payMaxL": 5,
+   "level": "Mid",
+   "domain": "B2C B2B",
+   "url": "https://wellfound.com/jobs/5130402-ui-ux-designer",
+   "note": "In office",
+   "firstSeen": "2026-12-02"
   },
   {
    "title": "Senior Analyst - UX Designer",
@@ -1803,7 +1878,7 @@ window.RADAR = {
    "payMinL": null,
    "payMaxL": null,
    "level": "Mid",
-   "domain": "Hiring Platform",
+   "domain": "B2C B2B",
    "url": "https://wellfound.com/jobs/5126930-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-11-21"
@@ -2579,7 +2654,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-11-17",
-   "exp": "4 - 8 years",
+   "exp": "4–8 yrs",
    "payMinL": 10,
    "payMaxL": 14,
    "level": "Senior",
@@ -6654,21 +6729,6 @@ window.RADAR = {
    "firstSeen": "2026-10-17"
   },
   {
-   "title": "Senior Interaction Designer",
-   "company": "NVIDIA",
-   "portal": "LinkedIn",
-   "city": "Pune",
-   "posted": "2026-10-16",
-   "exp": "8+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Gaming",
-   "url": "https://in.linkedin.com/jobs/view/senior-interaction-designer-at-nvidia-4479636836",
-   "note": "",
-   "firstSeen": "2026-11-06"
-  },
-  {
    "title": "Senior Product Designer - Figma",
    "company": "Stellaspire",
    "portal": "Hirist",
@@ -7494,31 +7554,16 @@ window.RADAR = {
    "firstSeen": "2026-10-02"
   },
   {
-   "title": "Senior product designer Tier 1 design institute only B2C",
-   "company": "Staffnixcom",
-   "portal": "Cutshort",
-   "city": "Pune",
-   "posted": "2026-09-25",
-   "exp": "5 - 8 years",
-   "payMinL": 27,
-   "payMaxL": 30,
-   "level": "Senior",
-   "domain": "B2C",
-   "url": "https://cutshort.io/jobs/product-design-jobs-in-pune/senior-product-designer-tier-1-design-institute-only-b2c-at-staffnixcom-123458",
-   "note": "In office · Recruiter",
-   "firstSeen": "2026-12-02"
-  },
-  {
    "title": "Senior UI/UX designer",
    "company": "Steps AI",
    "portal": "Wellfound",
    "city": "Hyderabad",
    "posted": "2026-09-24",
-   "exp": "1 year",
+   "exp": "1 yr",
    "payMinL": 3,
    "payMaxL": 9,
    "level": "Senior",
-   "domain": "AI",
+   "domain": "B2B",
    "url": "https://wellfound.com/jobs/3708292-senior-ui-ux-designer",
    "note": "Onsite or remote",
    "firstSeen": "2026-11-06"
@@ -7569,33 +7614,18 @@ window.RADAR = {
    "firstSeen": "2026-11-19"
   },
   {
-   "title": "Lead Product Designer Tier 1 design institute only B2C experience",
-   "company": "Staffnixcom",
-   "portal": "Cutshort",
-   "city": "Pune",
-   "posted": "2026-09-23",
-   "exp": "6 - 8 years",
-   "payMinL": 27,
-   "payMaxL": 30,
-   "level": "Lead",
-   "domain": "B2C",
-   "url": "https://cutshort.io/jobs/product-design-jobs-in-pune/lead-product-designer-tier-1-design-institute-only-b2c-experience-at-staffnixcom-123459",
-   "note": "In office · Recruiter",
-   "firstSeen": "2026-12-02"
-  },
-  {
    "title": "UI/UX Designer",
    "company": "kPaisa",
    "portal": "Wellfound",
    "city": "Mumbai",
    "posted": "2026-09-22",
-   "exp": "1 yr",
+   "exp": "1 year",
    "payMinL": 1.8,
    "payMaxL": 3,
    "level": "Mid",
-   "domain": "B2C",
+   "domain": "Fintech",
    "url": "https://wellfound.com/jobs/4754617-ui-ux-designer",
-   "note": "In office",
+   "note": "In office Mumbai",
    "firstSeen": "2026-11-06"
   },
   {
@@ -7989,21 +8019,6 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
-   "title": "Product Designer Tier 1 design institute only",
-   "company": "Staffnixcom",
-   "portal": "Cutshort",
-   "city": "Pune",
-   "posted": "2026-09-08",
-   "exp": "1 - 4 years",
-   "payMinL": 20,
-   "payMaxL": 21,
-   "level": "Mid",
-   "domain": "B2C",
-   "url": "https://cutshort.io/jobs/product-design-jobs-in-pune/product-designer-tier-1-design-institute-only-at-staffnixcom-123456",
-   "note": "In office · Recruiter",
-   "firstSeen": "2026-12-02"
-  },
-  {
    "title": "Senior Product Designer - Mobile App Designing",
    "company": "Vontier",
    "portal": "Hirist",
@@ -8109,42 +8124,12 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
-   "title": "Lead Product Designer Tier 1 Design college only",
-   "company": "Staffnixcom",
-   "portal": "Cutshort",
-   "city": "Pune",
-   "posted": "2026-08-27",
-   "exp": "5 - 8 years",
-   "payMinL": 37,
-   "payMaxL": 44,
-   "level": "Lead",
-   "domain": "B2C",
-   "url": "https://cutshort.io/jobs/product-design-jobs-in-pune/lead-product-designer-tier-1-design-college-only-at-staffnixcom-123461",
-   "note": "In office · Recruiter",
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "title": "Senior Product designer Top b2c product company Design Degree",
-   "company": "Staffnixcom",
-   "portal": "Cutshort",
-   "city": "Pune",
-   "posted": "2026-08-25",
-   "exp": "5 - 7 years",
-   "payMinL": 27,
-   "payMaxL": 30,
-   "level": "Senior",
-   "domain": "B2C",
-   "url": "https://cutshort.io/jobs/product-design-jobs-in-pune/senior-product-designer-top-b2c-product-company-design-degree-at-staffnixcom-123462",
-   "note": "In office · Recruiter",
-   "firstSeen": "2026-12-02"
-  },
-  {
    "title": "Product Design Lead (Design Systems, Usability, B2C)",
    "company": "TalentXO",
    "portal": "Cutshort",
    "city": "Pune",
    "posted": "2026-08-24",
-   "exp": "5 - 7 years",
+   "exp": "5-7 years",
    "payMinL": 30,
    "payMaxL": 35,
    "level": "Lead",
@@ -8240,7 +8225,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "AI",
    "url": "https://wellfound.com/jobs/4589350-ui-ux-designer",
-   "note": "In office Gurgaon",
+   "note": "In office",
    "firstSeen": "2026-11-06"
   },
   {
