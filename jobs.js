@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-02T04:59:00+05:30",
- "previousScanAt": "2026-12-02T03:40:00+05:30",
+ "scannedAt": "2026-12-02T08:29:00+05:30",
+ "previousScanAt": "2026-12-02T04:59:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -231,6 +231,21 @@ window.RADAR = {
    "domain": "E-commerce",
    "url": "https://in.linkedin.com/jobs/view/product-designer-at-spur-4494885819",
    "note": "In office, needs coding",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Svaaya",
+   "portal": "LinkedIn",
+   "city": "Mumbai",
+   "posted": "2026-12-01",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "Beauty Marketplace",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-svaaya-4494857841",
+   "note": "",
    "firstSeen": "2026-12-02"
   },
   {
@@ -609,19 +624,19 @@ window.RADAR = {
    "firstSeen": "2026-11-29"
   },
   {
-   "title": "Senior Interaction Designer",
-   "company": "NVIDIA",
+   "title": "Lead UI/UX Designer",
+   "company": "Ecolab",
    "portal": "LinkedIn",
-   "city": "Pune",
+   "city": "Bengaluru",
    "posted": "2026-11-28",
    "exp": "8+ yrs",
    "payMinL": null,
    "payMaxL": null,
-   "level": "Senior",
-   "domain": "Gaming",
-   "url": "https://in.linkedin.com/jobs/view/senior-interaction-designer-at-nvidia-4479636836",
+   "level": "Lead",
+   "domain": "Enterprise Software",
+   "url": "https://in.linkedin.com/jobs/view/lead-ui-ux-designer-at-ecolab-4488197329",
    "note": "",
-   "firstSeen": "2026-11-06"
+   "firstSeen": "2026-11-09"
   },
   {
    "title": "Product Design / Product Engineer/ Specialist",
@@ -1146,21 +1161,6 @@ window.RADAR = {
    "domain": "Consulting",
    "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-deloitte-4493416640",
    "note": "",
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "title": "UI/UX Designer",
-   "company": "CredxHire",
-   "portal": "Wellfound",
-   "city": "Hyderabad",
-   "posted": "2026-11-25",
-   "exp": "1 yr",
-   "payMinL": 3,
-   "payMaxL": 5,
-   "level": "Mid",
-   "domain": "B2C B2B",
-   "url": "https://wellfound.com/jobs/5130402-ui-ux-designer",
-   "note": "In office",
    "firstSeen": "2026-12-02"
   },
   {
@@ -1878,7 +1878,7 @@ window.RADAR = {
    "payMinL": null,
    "payMaxL": null,
    "level": "Mid",
-   "domain": "B2C B2B",
+   "domain": "Hiring Platform",
    "url": "https://wellfound.com/jobs/5126930-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-11-21"
@@ -2654,7 +2654,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-11-17",
-   "exp": "4–8 yrs",
+   "exp": "4-8 years",
    "payMinL": 10,
    "payMaxL": 14,
    "level": "Senior",
@@ -4237,21 +4237,6 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/staff-ux-interaction-designer-at-ge-vernova-4488403523",
    "note": "",
    "firstSeen": "2026-11-07"
-  },
-  {
-   "title": "Lead UI/UX Designer",
-   "company": "Ecolab",
-   "portal": "LinkedIn",
-   "city": "Bengaluru",
-   "posted": "2026-11-06",
-   "exp": "8+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Lead",
-   "domain": "Enterprise Software",
-   "url": "https://in.linkedin.com/jobs/view/lead-ui-ux-designer-at-ecolab-4488197329",
-   "note": "",
-   "firstSeen": "2026-11-09"
   },
   {
    "title": "product design",
@@ -6714,19 +6699,19 @@ window.RADAR = {
    "firstSeen": "2026-11-13"
   },
   {
-   "title": "UX Designer_Bangalore_HSR Layout",
-   "company": "triSys",
+   "title": "Senior Interaction Designer",
+   "company": "NVIDIA",
    "portal": "LinkedIn",
-   "city": "Bengaluru",
-   "posted": "2026-10-17",
-   "exp": "5–10 yrs",
+   "city": "Pune",
+   "posted": "2026-10-16",
+   "exp": "8+ yrs",
    "payMinL": null,
    "payMaxL": null,
    "level": "Senior",
-   "domain": "Product Design",
-   "url": "https://in.linkedin.com/jobs/view/ux-designer-bangalore-hsr-layout-at-trisys-4480583836",
+   "domain": "Gaming",
+   "url": "https://in.linkedin.com/jobs/view/senior-interaction-designer-at-nvidia-4479636836",
    "note": "",
-   "firstSeen": "2026-10-17"
+   "firstSeen": "2026-11-06"
   },
   {
    "title": "Senior Product Designer - Figma",
@@ -7563,7 +7548,7 @@ window.RADAR = {
    "payMinL": 3,
    "payMaxL": 9,
    "level": "Senior",
-   "domain": "B2B",
+   "domain": "AI",
    "url": "https://wellfound.com/jobs/3708292-senior-ui-ux-designer",
    "note": "Onsite or remote",
    "firstSeen": "2026-11-06"
@@ -7638,7 +7623,7 @@ window.RADAR = {
    "payMinL": 4,
    "payMaxL": 6,
    "level": "Mid",
-   "domain": "Local Grounds",
+   "domain": "B2C",
    "url": "https://wellfound.com/jobs/3534385-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-11-06"
@@ -7713,7 +7698,7 @@ window.RADAR = {
    "payMinL": 12,
    "payMaxL": 18,
    "level": "Senior",
-   "domain": "FinTech",
+   "domain": "PropTech FinTech",
    "url": "https://wellfound.com/jobs/4745955-senior-ui-ux-product-designer",
    "note": "Hybrid",
    "firstSeen": "2026-11-06"
@@ -8124,18 +8109,18 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
-   "title": "Product Design Lead (Design Systems, Usability, B2C)",
-   "company": "TalentXO",
+   "title": "Product Design Lead B2C Tier 1 design institute only",
+   "company": "Staffnixcom",
    "portal": "Cutshort",
    "city": "Pune",
    "posted": "2026-08-24",
-   "exp": "5-7 years",
-   "payMinL": 30,
-   "payMaxL": 35,
+   "exp": "5-8 years",
+   "payMinL": 40,
+   "payMaxL": 45,
    "level": "Lead",
    "domain": "B2C",
    "url": "https://cutshort.io/jobs/product-design-jobs-in-pune",
-   "note": "In office",
+   "note": "In office · Recruiter",
    "firstSeen": "2026-12-01"
   },
   {
@@ -8225,7 +8210,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "AI",
    "url": "https://wellfound.com/jobs/4589350-ui-ux-designer",
-   "note": "In office",
+   "note": "In office Gurgaon",
    "firstSeen": "2026-11-06"
   },
   {
