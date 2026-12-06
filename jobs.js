@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-05T18:14:00+05:30",
- "previousScanAt": "2026-12-04T10:30:00+05:30",
+ "scannedAt": "2026-12-06T18:14:00+05:30",
+ "previousScanAt": "2026-12-05T18:14:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -8,6 +8,51 @@ window.RADAR = {
   "Company career pages"
  ],
  "jobs": [
+  {
+   "title": "PRODUCT DESIGNER L2",
+   "company": "Wipro",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-12-06",
+   "exp": "5–8 yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-l2-at-wipro-4498945081",
+   "note": "",
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "title": "UI/UX Designer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+   "company": "HONHR",
+   "portal": "LinkedIn",
+   "city": "Mumbai",
+   "posted": "2026-12-06",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4498939409",
+   "note": "",
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "title": "UI/UX Designer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+   "company": "HONHR",
+   "portal": "LinkedIn",
+   "city": "Delhi",
+   "posted": "2026-12-06",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4498924710",
+   "note": "",
+   "firstSeen": "2026-12-06"
+  },
   {
    "title": "Senior UX Designer, Marketplace & CX",
    "company": "eBay",
@@ -82,6 +127,51 @@ window.RADAR = {
    "url": "https://www.instahyre.com/job-520126-uiux-l3-designer-at-mathco-bangalore/",
    "note": "Hybrid",
    "firstSeen": "2026-12-05"
+  },
+  {
+   "title": "Senior Product Designer",
+   "company": "Route Mobile Limited",
+   "portal": "LinkedIn",
+   "city": "Mumbai",
+   "posted": "2026-12-05",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "Cloud Communications",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-route-mobile-limited-4440785084",
+   "note": "Hybrid",
+   "firstSeen": "2026-11-06"
+  },
+  {
+   "title": "Lead Product Designer",
+   "company": "Tide",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-12-05",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Lead",
+   "domain": "Fintech",
+   "url": "https://in.linkedin.com/jobs/view/lead-product-designer-at-tide-4489819975",
+   "note": "Hybrid",
+   "firstSeen": "2026-11-14"
+  },
+  {
+   "title": "Staff UX Interaction Designer",
+   "company": "GE Vernova",
+   "portal": "LinkedIn",
+   "city": "Hyderabad",
+   "posted": "2026-12-05",
+   "exp": "8+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Staff",
+   "domain": "Industrial IoT",
+   "url": "https://in.linkedin.com/jobs/view/staff-ux-interaction-designer-at-ge-vernova-4489802544",
+   "note": "",
+   "firstSeen": "2026-11-16"
   },
   {
    "title": "Samta - Product Designer - Figma",
@@ -262,6 +352,21 @@ window.RADAR = {
    "url": "https://www.hirist.com/j/infinity-learn-product-designersenior-product-designer-1687844",
    "note": "Hybrid",
    "firstSeen": "2026-12-05"
+  },
+  {
+   "title": "User Interface Designer",
+   "company": "Denec Corporation",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-12-04",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/user-interface-designer-at-denec-corporation-4496124721",
+   "note": "",
+   "firstSeen": "2026-12-06"
   },
   {
    "title": "Lead Product Designer",
@@ -1149,6 +1254,36 @@ window.RADAR = {
    "firstSeen": "2026-12-03"
   },
   {
+   "title": "User Experience Designer I",
+   "company": "Esko",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-12-01",
+   "exp": "1–3 yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-i-at-esko-4497026976",
+   "note": "",
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "title": "AI Learning Experience - Designer",
+   "company": "UniAthena",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-12-01",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/ai-learning-experience-designer-at-uniathena-4496618229",
+   "note": "",
+   "firstSeen": "2026-12-06"
+  },
+  {
    "title": "UX Designer III",
    "company": "PDI Technologies",
    "portal": "LinkedIn",
@@ -1419,6 +1554,21 @@ window.RADAR = {
    "firstSeen": "2026-12-04"
   },
   {
+   "title": "UX/UI Designer",
+   "company": "Dibzz",
+   "portal": "LinkedIn",
+   "city": "Delhi",
+   "posted": "2026-11-29",
+   "exp": "1–3 yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/ux-ui-designer-at-dibzz-4495602783",
+   "note": "",
+   "firstSeen": "2026-12-06"
+  },
+  {
    "title": "Staff Product Designer",
    "company": "ServiceTitan",
    "portal": "LinkedIn",
@@ -1552,6 +1702,21 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/senior-interaction-designer-at-nvidia-4479636836",
    "note": "",
    "firstSeen": "2026-11-06"
+  },
+  {
+   "title": "Engineer II Product Design",
+   "company": "Copeland",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-11-28",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/engineer-ii-product-design-at-copeland-4470153327",
+   "note": "",
+   "firstSeen": "2026-12-06"
   },
   {
    "title": "Product Design / Product Engineer/ Specialist",
@@ -1702,6 +1867,21 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/senior-user-experience-designer-security-at-n-able-4494212168",
    "note": "Hybrid",
    "firstSeen": "2026-12-04"
+  },
+  {
+   "title": "Lead Hardware Design Engineer for Comfort Actuator Product",
+   "company": "Bosch",
+   "portal": "Company site",
+   "city": "Bengaluru",
+   "posted": "2026-11-27",
+   "exp": "6–10 yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Lead",
+   "domain": "",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163963348-lead-hardware-design-engineer-for-comfort-actuator-product",
+   "note": "",
+   "firstSeen": "2026-12-06"
   },
   {
    "title": "UI/UX Designer",
@@ -2589,6 +2769,36 @@ window.RADAR = {
    "firstSeen": "2026-11-28"
   },
   {
+   "title": "Furniture Designer — Luxury craft segment",
+   "company": "Nolwa",
+   "portal": "LinkedIn",
+   "city": "Hyderabad",
+   "posted": "2026-11-23",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/furniture-designer-%E2%80%94-luxury-craft-segment-at-nolwa-4492383238",
+   "note": "",
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "title": "Head of Product Design",
+   "company": "Otavo.ai",
+   "portal": "LinkedIn",
+   "city": "Delhi",
+   "posted": "2026-11-22",
+   "exp": "5–20 yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Staff",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/head-of-product-design-at-otavo-ai-4490405570",
+   "note": "",
+   "firstSeen": "2026-12-06"
+  },
+  {
    "title": "Lead UI/UX Designer | Visteon App Store",
    "company": "Visteon Corporation",
    "portal": "LinkedIn",
@@ -2917,6 +3127,21 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/product-designer-ii-at-microsoft-4477166566",
    "note": "",
    "firstSeen": "2026-10-09"
+  },
+  {
+   "title": "UI UX Designer",
+   "company": "Cvent",
+   "portal": "LinkedIn",
+   "city": "Gurgaon",
+   "posted": "2026-11-20",
+   "exp": "3+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-cvent-4492588474",
+   "note": "",
+   "firstSeen": "2026-12-06"
   },
   {
    "title": "Lead product Designer",
@@ -4120,21 +4345,6 @@ window.RADAR = {
   },
   {
    "title": "Senior Product Designer",
-   "company": "Route Mobile Limited",
-   "portal": "LinkedIn",
-   "city": "Mumbai",
-   "posted": "2026-11-13",
-   "exp": "",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Cloud Communications",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-route-mobile-limited-4440785084",
-   "note": "Hybrid",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "title": "Senior Product Designer",
    "company": "Priceline",
    "portal": "LinkedIn",
    "city": "Mumbai",
@@ -4162,21 +4372,6 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/vice-president-product-design-pipeline-requisition-at-bny-4438640366",
    "note": "",
    "firstSeen": "2026-11-06"
-  },
-  {
-   "title": "Lead Product Designer",
-   "company": "Tide",
-   "portal": "LinkedIn",
-   "city": "Bengaluru",
-   "posted": "2026-11-13",
-   "exp": "",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Lead",
-   "domain": "Fintech",
-   "url": "https://in.linkedin.com/jobs/view/lead-product-designer-at-tide-4489819975",
-   "note": "Hybrid",
-   "firstSeen": "2026-11-14"
   },
   {
    "title": "UI/UX Designer",
@@ -4207,21 +4402,6 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-hsbc-4490712772",
    "note": "",
    "firstSeen": "2026-11-14"
-  },
-  {
-   "title": "Staff UX Interaction Designer",
-   "company": "GE Vernova",
-   "portal": "LinkedIn",
-   "city": "Hyderabad",
-   "posted": "2026-11-13",
-   "exp": "8+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Staff",
-   "domain": "Industrial IoT",
-   "url": "https://in.linkedin.com/jobs/view/staff-ux-interaction-designer-at-ge-vernova-4489802544",
-   "note": "",
-   "firstSeen": "2026-11-16"
   },
   {
    "title": "Senior Product Designer",
@@ -5529,6 +5709,21 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
+   "title": "UX Designer/ Java developer",
+   "company": "Bosch",
+   "portal": "Company site",
+   "city": "Bengaluru",
+   "posted": "2026-11-04",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159553918-ux-designer-java-developer",
+   "note": "",
+   "firstSeen": "2026-12-06"
+  },
+  {
    "title": "Senior Product Designer - Figma",
    "company": "Recro",
    "portal": "Hirist",
@@ -6639,6 +6834,21 @@ window.RADAR = {
    "firstSeen": "2026-12-03"
   },
   {
+   "title": "Product Designer (B2C, 0-to-1)",
+   "company": "PWORLD Jobs & Education",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-10-28",
+   "exp": "3+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-b2c-0-to-1-at-pworld-jobs-education-4484420420",
+   "note": "",
+   "firstSeen": "2026-12-06"
+  },
+  {
    "title": "Senior UX Designer (Full-stack - UI, UX and Research)",
    "company": "talentxo",
    "portal": "Wellfound",
@@ -7194,81 +7404,6 @@ window.RADAR = {
    "firstSeen": "2026-10-21"
   },
   {
-   "title": "Senior Product Designer",
-   "company": "Aspora",
-   "portal": "LinkedIn",
-   "city": "Bengaluru",
-   "posted": "2026-10-21",
-   "exp": "",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Fintech, remittance",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-aspora-4428813846",
-   "note": "",
-   "firstSeen": "2026-10-01"
-  },
-  {
-   "title": "Senior Product Designer",
-   "company": "IDFC FIRST Bank",
-   "portal": "LinkedIn",
-   "city": "Mumbai",
-   "posted": "2026-10-21",
-   "exp": "5-7 yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Fintech",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-idfc-first-bank-4478973567",
-   "note": "",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "title": "Product Designer",
-   "company": "IntraEdge",
-   "portal": "LinkedIn",
-   "city": "Gurgaon",
-   "posted": "2026-10-21",
-   "exp": "3+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Financial Services",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-at-intraedge-4478994955",
-   "note": "Hybrid",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "title": "Principal UX designer",
-   "company": "HG Insights",
-   "portal": "LinkedIn",
-   "city": "Pune",
-   "posted": "2026-10-21",
-   "exp": "10+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Staff",
-   "domain": "B2B SaaS",
-   "url": "https://in.linkedin.com/jobs/view/principal-ux-designer-at-hg-insights-4465017854",
-   "note": "",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "title": "Senior eCommerce UX/UI Designer - Remote APAC",
-   "company": "WON",
-   "portal": "LinkedIn",
-   "city": "Delhi",
-   "posted": "2026-10-21",
-   "exp": "5+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "E-commerce",
-   "url": "https://in.linkedin.com/jobs/view/senior-ecommerce-ux-ui-designer-remote-apac-at-won-4486052595",
-   "note": "Remote",
-   "firstSeen": "2026-11-06"
-  },
-  {
    "title": "Product Designer (Part-Time, Contract)",
    "company": "The GoodStack Company",
    "portal": "Wellfound",
@@ -7312,6 +7447,21 @@ window.RADAR = {
    "url": "https://www.hirist.tech/j/wheelseye-senior-product-designer-fleet-owner-app-telematics-1679242",
    "note": "",
    "firstSeen": "2026-11-06"
+  },
+  {
+   "title": "UX Designer_Bangalore_HSR Layout",
+   "company": "triSys",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-10-17",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/ux-designer-bangalore-hsr-layout-at-trisys-4480583836",
+   "note": "",
+   "firstSeen": "2026-12-06"
   },
   {
    "title": "Senior Product Designer - Figma",
@@ -7449,21 +7599,6 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
-   "title": "UI/UX Designer",
-   "company": "Vontier",
-   "portal": "Hirist",
-   "city": "Mumbai",
-   "posted": "2026-10-14",
-   "exp": "5–10 yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Mid",
-   "domain": "",
-   "url": "https://www.hirist.tech/j/vontier-uiux-designer-1669198",
-   "note": "",
-   "firstSeen": "2026-11-06"
-  },
-  {
    "title": "UI/UX Designer/Trainer",
    "company": "Global Industrial Company",
    "portal": "LinkedIn",
@@ -7507,21 +7642,6 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-anchanto-4476413261",
    "note": "",
    "firstSeen": "2026-11-06"
-  },
-  {
-   "title": "Product Designer",
-   "company": "Weekday AI (YC W21)",
-   "portal": "LinkedIn",
-   "city": "Bengaluru",
-   "posted": "2026-10-13",
-   "exp": "5+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "B2B SaaS",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-at-weekday-ai-yc-w21-4478775017",
-   "note": "",
-   "firstSeen": "2026-11-26"
   },
   {
    "title": "Product Designer - Figma",
@@ -7614,64 +7734,19 @@ window.RADAR = {
    "firstSeen": "2026-10-10"
   },
   {
-   "title": "UI/UX Designer",
-   "company": "Epergne Solutions",
+   "title": "UI UX Design Trainer",
+   "company": "IT Education Centre",
    "portal": "LinkedIn",
-   "city": "Hyderabad",
+   "city": "Pune",
    "posted": "2026-10-09",
-   "exp": "",
+   "exp": "2–5 yrs",
    "payMinL": null,
    "payMaxL": null,
    "level": "Mid",
    "domain": "",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-epergne-solutions-4477656382",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-design-trainer-at-it-education-centre-4477828657",
    "note": "",
-   "firstSeen": "2026-11-25"
-  },
-  {
-   "title": "UI/UX Designer",
-   "company": "Epergne Solutions",
-   "portal": "LinkedIn",
-   "city": "Delhi",
-   "posted": "2026-10-09",
-   "exp": "5+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Software",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-epergne-solutions-4477661390",
-   "note": "Remote",
-   "firstSeen": "2026-11-25"
-  },
-  {
-   "title": "UI/UX Designer",
-   "company": "Epergne Solutions",
-   "portal": "LinkedIn",
-   "city": "Mumbai",
-   "posted": "2026-10-09",
-   "exp": "5+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Software",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-epergne-solutions-4477645913",
-   "note": "Remote",
-   "firstSeen": "2026-12-01"
-  },
-  {
-   "title": "UI/UX Designer",
-   "company": "Epergne Solutions",
-   "portal": "LinkedIn",
-   "city": "Bengaluru",
-   "posted": "2026-10-09",
-   "exp": "5+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Software",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-epergne-solutions-4477661389",
-   "note": "Remote",
-   "firstSeen": "2026-12-02"
+   "firstSeen": "2026-12-06"
   },
   {
    "title": "UX Researcher - Product Design",
@@ -7897,6 +7972,21 @@ window.RADAR = {
    "url": "https://www.instahyre.com/job-442289-senior-product-designer-at-subscribili-bangalore/",
    "note": "",
    "firstSeen": "2026-10-02"
+  },
+  {
+   "title": "Staff Product Designer - India",
+   "company": "Syfe",
+   "portal": "LinkedIn",
+   "city": "Gurgaon",
+   "posted": "2026-10-01",
+   "exp": "10+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Staff",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/staff-product-designer-india-at-syfe-4474142436",
+   "note": "",
+   "firstSeen": "2026-12-06"
   },
   {
    "title": "Product Designer",
@@ -8304,6 +8394,21 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
+   "title": "Marketing Communications Specialist (Visual Design & Collateral Development) with 3 to 7 years of experience",
+   "company": "Quest Global",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-09-16",
+   "exp": "5–7 yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/marketing-communications-specialist-visual-design-collateral-development-with-3-to-7-years-of-experience-at-quest-global-4466899002",
+   "note": "",
+   "firstSeen": "2026-12-06"
+  },
+  {
    "title": "Product Designer III - Adobe Creative Suite",
    "company": "HyrMe",
    "portal": "Hirist",
@@ -8377,6 +8482,21 @@ window.RADAR = {
    "url": "https://www.hirist.tech/j/indegene-senior-uiux-designer-1670625",
    "note": "",
    "firstSeen": "2026-10-02"
+  },
+  {
+   "title": "Platform Product Designer",
+   "company": "JazzX AI",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-09-11",
+   "exp": "6+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/platform-product-designer-at-jazzx-ai-4463970068",
+   "note": "",
+   "firstSeen": "2026-12-06"
   },
   {
    "title": "Senior Product Designer",
@@ -8484,21 +8604,6 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
-   "title": "Senior Product Designer - Mobile App Designing",
-   "company": "Vontier",
-   "portal": "Hirist",
-   "city": "Bengaluru",
-   "posted": "2026-09-07",
-   "exp": "7–11 yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Mobile App",
-   "url": "https://www.hirist.tech/j/vontier-senior-product-designer-mobile-app-designing-1669186",
-   "note": "",
-   "firstSeen": "2026-10-02"
-  },
-  {
    "title": "Lead UX Designer - Insurance Domain",
    "company": "GSM People Consulting",
    "portal": "Hirist",
@@ -8559,6 +8664,21 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
+   "title": "Product Designer",
+   "company": "ASTIKA SOFTWARE TECHNOLOGIES PRIVATE LIMITED",
+   "portal": "LinkedIn",
+   "city": "Mumbai",
+   "posted": "2026-08-27",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-astika-software-technologies-private-limited-4457746138",
+   "note": "",
+   "firstSeen": "2026-12-06"
+  },
+  {
    "title": "Senior Product Designer",
    "company": "Get My Parking",
    "portal": "Wellfound",
@@ -8604,21 +8724,6 @@ window.RADAR = {
    "firstSeen": "2026-11-20"
   },
   {
-   "title": "UX/UI Designer",
-   "company": "Apple",
-   "portal": "LinkedIn",
-   "city": "Bengaluru",
-   "posted": "2026-08-19",
-   "exp": "1+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Mid",
-   "domain": "Manufacturing Data",
-   "url": "https://in.linkedin.com/jobs/view/ux-ui-designer-at-apple-4454938841",
-   "note": "Hybrid needs coding",
-   "firstSeen": "2026-11-28"
-  },
-  {
    "title": "UI UX Designer",
    "company": "Xane AI",
    "portal": "Wellfound",
@@ -8662,21 +8767,6 @@ window.RADAR = {
    "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001312974-lead-product-designer-i",
    "note": "In office",
    "firstSeen": "2026-11-05"
-  },
-  {
-   "title": "UI/UX Designer",
-   "company": "peopleHum",
-   "portal": "LinkedIn",
-   "city": "Bengaluru",
-   "posted": "2026-08-07",
-   "exp": "",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Mid",
-   "domain": "",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-peoplehum-4450300808",
-   "note": "",
-   "firstSeen": "2026-12-04"
   }
  ]
 };
