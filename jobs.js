@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-10T00:13:00+05:30",
- "previousScanAt": "2026-12-09T22:59:00+05:30",
+ "scannedAt": "2026-12-10T02:57:00+05:30",
+ "previousScanAt": "2026-12-10T00:13:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -3348,7 +3348,7 @@ window.RADAR = {
    "payMinL": 3,
    "payMaxL": 5,
    "level": "Mid",
-   "domain": "",
+   "domain": "B2C B2B",
    "url": "https://wellfound.com/jobs/5130402-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-12-05"
@@ -7989,6 +7989,21 @@ window.RADAR = {
    "firstSeen": "2026-11-20"
   },
   {
+   "title": "Senior UI/UX designer",
+   "company": "Steps AI",
+   "portal": "Wellfound",
+   "city": "Hyderabad",
+   "posted": "2026-10-10",
+   "exp": "1 yr",
+   "payMinL": 3,
+   "payMaxL": 9,
+   "level": "Senior",
+   "domain": "AI",
+   "url": "https://wellfound.com/jobs/3708292-senior-ui-ux-designer",
+   "note": "Onsite or remote",
+   "firstSeen": "2026-12-10"
+  },
+  {
    "title": "UI/UX Design Lead - Human Computer Interaction",
    "company": "HiPos Consulting",
    "portal": "Hirist",
@@ -8259,6 +8274,21 @@ window.RADAR = {
    "firstSeen": "2026-10-02"
   },
   {
+   "title": "Staff Product Designer - India",
+   "company": "Syfe",
+   "portal": "LinkedIn",
+   "city": "Gurgaon",
+   "posted": "2026-10-01",
+   "exp": "10+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Staff",
+   "domain": "WealthTech",
+   "url": "https://in.linkedin.com/jobs/view/staff-product-designer-india-at-syfe-4474142436",
+   "note": "",
+   "firstSeen": "2026-12-10"
+  },
+  {
    "title": "Senior/Lead Product Designer - Prototyping Tools",
    "company": "Arting Digital",
    "portal": "Hirist",
@@ -8420,7 +8450,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4754617-ui-ux-designer",
-   "note": "In office",
+   "note": "In office,Mumbai",
    "firstSeen": "2026-11-06"
   },
   {
@@ -8604,6 +8634,21 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
+   "title": "Senior Product Designer",
+   "company": "Xometry",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-09-14",
+   "exp": "5+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "B2B SaaS",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-xometry-4461334468",
+   "note": "Hybrid needs coding",
+   "firstSeen": "2026-12-10"
+  },
+  {
    "title": "Senior UX/UI Designer",
    "company": "4S Advisory",
    "portal": "Hirist",
@@ -8634,6 +8679,21 @@ window.RADAR = {
    "firstSeen": "2026-12-09"
   },
   {
+   "title": "Staff Product Designer",
+   "company": "JazzX AI",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-09-11",
+   "exp": "10+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Staff",
+   "domain": "AI",
+   "url": "https://in.linkedin.com/jobs/view/staff-product-designer-at-jazzx-ai-4463950753",
+   "note": "Hybrid",
+   "firstSeen": "2026-12-10"
+  },
+  {
    "title": "Product Designer",
    "company": "AM:PM Network",
    "portal": "Wellfound",
@@ -8645,7 +8705,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4316320-product-designer",
-   "note": "In office",
+   "note": "In office,Mumbai",
    "firstSeen": "2026-11-26"
   },
   {
@@ -8673,7 +8733,7 @@ window.RADAR = {
    "payMinL": 2.4,
    "payMaxL": 4.8,
    "level": "Mid",
-   "domain": "",
+   "domain": "Engineering",
    "url": "https://wellfound.com/jobs/4681308-ui-ux-designer",
    "note": "Remote",
    "firstSeen": "2026-12-07"
@@ -8724,6 +8784,21 @@ window.RADAR = {
    "firstSeen": "2026-12-06"
   },
   {
+   "title": "Director of Product Design (B2C)",
+   "company": "TalentXO",
+   "portal": "Cutshort",
+   "city": "Bengaluru",
+   "posted": "2026-08-24",
+   "exp": "12-15 years",
+   "payMinL": 50,
+   "payMaxL": 60,
+   "level": "Staff",
+   "domain": "B2C Product",
+   "url": "https://cutshort.io/jobs/product-design-jobs",
+   "note": "",
+   "firstSeen": "2026-12-10"
+  },
+  {
    "title": "Product Design Lead (Design Systems, Usability, B2C)",
    "company": "TalentXO",
    "portal": "Cutshort",
@@ -8734,7 +8809,7 @@ window.RADAR = {
    "payMaxL": 35,
    "level": "Lead",
    "domain": "B2C",
-   "url": "https://cutshort.io/jobs/product-design-jobs",
+   "url": "https://cutshort.io/jobs/product-design-jobs-in-pune",
    "note": "In office",
    "firstSeen": "2026-12-10"
   },
