@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-11T00:35:00+05:30",
- "previousScanAt": "2026-12-10T02:57:00+05:30",
+ "scannedAt": "2026-12-11T02:03:00+05:30",
+ "previousScanAt": "2026-12-11T00:35:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -17,7 +17,7 @@ window.RADAR = {
    "exp": "3 years",
    "payMinL": 4,
    "payMaxL": 6,
-   "level": "Senior",
+   "level": "Mid",
    "domain": "B2B",
    "url": "https://wellfound.com/jobs/5288998-ux-ui-designer-remote",
    "note": "Remote · Recruiter",
@@ -333,9 +333,9 @@ window.RADAR = {
    "payMinL": null,
    "payMaxL": null,
    "level": "Senior",
-   "domain": "B2B",
+   "domain": "AI",
    "url": "https://wellfound.com/jobs/5269068-design-engineer-ui-ux-front-end-gandiva-ai-colosseum",
-   "note": "Remote needs coding",
+   "note": "Remote, needs coding",
    "firstSeen": "2026-12-09"
   },
   {
@@ -945,8 +945,8 @@ window.RADAR = {
    "city": "Delhi",
    "posted": "2026-12-04",
    "exp": "5 yrs",
-   "payMinL": 58,
-   "payMaxL": 58,
+   "payMinL": null,
+   "payMaxL": null,
    "level": "Senior",
    "domain": "B2C B2B",
    "url": "https://wellfound.com/jobs/5206286-senior-product-designer-priv-controls",
@@ -3685,15 +3685,15 @@ window.RADAR = {
   },
   {
    "title": "UI/UX Designer",
-   "company": "CredX",
+   "company": "CredxHire",
    "portal": "Wellfound",
    "city": "Hyderabad",
    "posted": "2026-11-20",
-   "exp": "1 year",
+   "exp": "1 yr",
    "payMinL": null,
    "payMaxL": null,
    "level": "Mid",
-   "domain": "B2C B2B",
+   "domain": "B2B",
    "url": "https://wellfound.com/jobs/5126930-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-11-21"
@@ -4454,7 +4454,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-11-16",
-   "exp": "4–8 yrs",
+   "exp": "4-8 yrs",
    "payMinL": 10,
    "payMaxL": 14,
    "level": "Senior",
@@ -7649,7 +7649,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Bengaluru",
    "posted": "2026-10-23",
-   "exp": "5 years",
+   "exp": "5+ years",
    "payMinL": 34,
    "payMaxL": 50,
    "level": "Senior",
@@ -8465,7 +8465,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4754617-ui-ux-designer",
-   "note": "In office Mumbai",
+   "note": "In office",
    "firstSeen": "2026-11-06"
   },
   {
@@ -8705,7 +8705,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4316320-product-designer",
-   "note": "In office Mumbai",
+   "note": "In office",
    "firstSeen": "2026-11-26"
   },
   {
@@ -8793,9 +8793,9 @@ window.RADAR = {
    "payMinL": 30,
    "payMaxL": 35,
    "level": "Lead",
-   "domain": "B2C",
+   "domain": "B2C Products",
    "url": "https://cutshort.io/jobs/product-design-jobs-in-pune",
-   "note": "Profitable Remote needs coding",
+   "note": "Profitable",
    "firstSeen": "2026-12-10"
   },
   {
