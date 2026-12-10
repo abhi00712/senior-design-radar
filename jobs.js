@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-11T02:03:00+05:30",
- "previousScanAt": "2026-12-11T00:35:00+05:30",
+ "scannedAt": "2026-12-11T04:43:00+05:30",
+ "previousScanAt": "2026-12-11T02:03:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -204,6 +204,21 @@ window.RADAR = {
    "firstSeen": "2026-12-11"
   },
   {
+   "title": "UI/UX Designer",
+   "company": "JobUniverse",
+   "portal": "LinkedIn",
+   "city": "Mumbai",
+   "posted": "2026-12-10",
+   "exp": "5+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "AI SaaS",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-jobuniverse-4501044136",
+   "note": "",
+   "firstSeen": "2026-12-11"
+  },
+  {
    "title": "Senior Product Designer",
    "company": "Arcadis",
    "portal": "LinkedIn",
@@ -335,7 +350,7 @@ window.RADAR = {
    "level": "Senior",
    "domain": "AI",
    "url": "https://wellfound.com/jobs/5269068-design-engineer-ui-ux-front-end-gandiva-ai-colosseum",
-   "note": "Remote, needs coding",
+   "note": "Remote,needs coding",
    "firstSeen": "2026-12-09"
   },
   {
@@ -944,13 +959,13 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Delhi",
    "posted": "2026-12-04",
-   "exp": "5 yrs",
+   "exp": "",
    "payMinL": null,
    "payMaxL": null,
    "level": "Senior",
    "domain": "B2C B2B",
    "url": "https://wellfound.com/jobs/5206286-senior-product-designer-priv-controls",
-   "note": "",
+   "note": "Hybrid",
    "firstSeen": "2026-12-05"
   },
   {
@@ -1672,6 +1687,21 @@ window.RADAR = {
    "url": "https://www.hirist.tech/j/waferwire-cloud-technology-solutions-senior-uxui-designer-1687080",
    "note": "",
    "firstSeen": "2026-12-03"
+  },
+  {
+   "title": "UX Designer",
+   "company": "Target",
+   "portal": "Company site",
+   "city": "Bengaluru",
+   "posted": "2026-12-02",
+   "exp": "1+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "Retail",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/UX-Designer_R0000482200",
+   "note": "Hybrid",
+   "firstSeen": "2026-12-11"
   },
   {
    "title": "Tamasha.live - UI/UX Designer",
@@ -3685,15 +3715,15 @@ window.RADAR = {
   },
   {
    "title": "UI/UX Designer",
-   "company": "CredxHire",
+   "company": "CredX",
    "portal": "Wellfound",
    "city": "Hyderabad",
    "posted": "2026-11-20",
-   "exp": "1 yr",
+   "exp": "1 year",
    "payMinL": null,
    "payMaxL": null,
    "level": "Mid",
-   "domain": "B2B",
+   "domain": "B2C B2B",
    "url": "https://wellfound.com/jobs/5126930-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-11-21"
@@ -4454,7 +4484,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-11-16",
-   "exp": "4-8 yrs",
+   "exp": "4–8 yrs",
    "payMinL": 10,
    "payMaxL": 14,
    "level": "Senior",
@@ -7649,11 +7679,11 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Bengaluru",
    "posted": "2026-10-23",
-   "exp": "5+ years",
+   "exp": "5 years",
    "payMinL": 34,
    "payMaxL": 50,
    "level": "Senior",
-   "domain": "AI",
+   "domain": "B2B AI",
    "url": "https://wellfound.com/jobs/73636-senior-product-ux-ui-designer-6-years-of-experience",
    "note": "In office",
    "firstSeen": "2026-10-24"
@@ -8705,7 +8735,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4316320-product-designer",
-   "note": "In office",
+   "note": "In office,Mumbai",
    "firstSeen": "2026-11-26"
   },
   {
@@ -8722,21 +8752,6 @@ window.RADAR = {
    "url": "https://wellfound.com/jobs/4689777-lead-product-designer",
    "note": "In office",
    "firstSeen": "2026-10-01"
-  },
-  {
-   "title": "UI/UX Designer",
-   "company": "Artikate Studio",
-   "portal": "Wellfound",
-   "city": "Gurgaon",
-   "posted": "2026-09-07",
-   "exp": "1 year",
-   "payMinL": 2.4,
-   "payMaxL": 4.8,
-   "level": "Mid",
-   "domain": "Engineering",
-   "url": "https://wellfound.com/jobs/4681308-ui-ux-designer",
-   "note": "Remote Everywhere",
-   "firstSeen": "2026-12-07"
   },
   {
    "title": "Interaction Designer",
@@ -8795,7 +8810,7 @@ window.RADAR = {
    "level": "Lead",
    "domain": "B2C Products",
    "url": "https://cutshort.io/jobs/product-design-jobs-in-pune",
-   "note": "Profitable",
+   "note": "Profitable In office",
    "firstSeen": "2026-12-10"
   },
   {
