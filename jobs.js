@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-12T01:46:00+05:30",
- "previousScanAt": "2026-12-11T04:43:00+05:30",
+ "scannedAt": "2026-12-12T03:17:00+05:30",
+ "previousScanAt": "2026-12-12T01:46:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -905,7 +905,7 @@ window.RADAR = {
    "level": "Senior",
    "domain": "B2B",
    "url": "https://wellfound.com/jobs/5200006-product-designer",
-   "note": "In office",
+   "note": "In office Bengaluru",
    "firstSeen": "2026-12-07"
   },
   {
@@ -2598,7 +2598,7 @@ window.RADAR = {
    "payMinL": 3,
    "payMaxL": 5,
    "level": "Mid",
-   "domain": "",
+   "domain": "B2C B2B",
    "url": "https://wellfound.com/jobs/5130402-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-12-12"
@@ -2767,6 +2767,21 @@ window.RADAR = {
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163963348-lead-hardware-design-engineer-for-comfort-actuator-product",
    "note": "",
    "firstSeen": "2026-12-06"
+  },
+  {
+   "title": "Product Design Engineer",
+   "company": "Aggreko",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-11-27",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/product-design-engineer-at-aggreko-4487791578",
+   "note": "needs coding",
+   "firstSeen": "2026-12-12"
   },
   {
    "title": "UI/UX Designer",
@@ -3528,7 +3543,7 @@ window.RADAR = {
    "payMinL": 50,
    "payMaxL": 60,
    "level": "Staff",
-   "domain": "B2C Fintech",
+   "domain": "B2C Product",
    "url": "https://cutshort.io/jobs/product-design-jobs",
    "note": "",
    "firstSeen": "2026-12-12"
@@ -3712,6 +3727,21 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/furniture-designer-%E2%80%94-luxury-craft-segment-at-nolwa-4492383238",
    "note": "",
    "firstSeen": "2026-12-06"
+  },
+  {
+   "title": "Senior Product Design Engineer",
+   "company": "Emerson",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-11-23",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-design-engineer-at-emerson-4493636476",
+   "note": "needs coding",
+   "firstSeen": "2026-12-12"
   },
   {
    "title": "Head of Product Design",
@@ -4679,7 +4709,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-11-16",
-   "exp": "4 - 8 years",
+   "exp": "4-8 years",
    "payMinL": 10,
    "payMaxL": 14,
    "level": "Senior",
@@ -4925,7 +4955,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2B",
    "url": "https://wellfound.com/jobs/5081939-founding-product-designer",
-   "note": "In office",
+   "note": "In office Bengaluru",
    "firstSeen": "2026-11-16"
   },
   {
@@ -5347,21 +5377,6 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/senior-user-experience-designer-ux-design-consultant-at-inrhythm-4489296205",
    "note": "",
    "firstSeen": "2026-11-16"
-  },
-  {
-   "title": "Product Designer",
-   "company": "CloudSEK",
-   "portal": "Wellfound",
-   "city": "Bengaluru",
-   "posted": "2026-11-12",
-   "exp": "",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Mid",
-   "domain": "B2B",
-   "url": "https://wellfound.com/jobs/3523277-product-designer",
-   "note": "In office",
-   "firstSeen": "2026-12-12"
   },
   {
    "title": "Senior UX Designer",
@@ -7794,21 +7809,6 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
-   "title": "Figma Ninja - UI Designer",
-   "company": "Monsoonfish Inc. UX & UI Design agency",
-   "portal": "LinkedIn",
-   "city": "Pune",
-   "posted": "2026-10-24",
-   "exp": "2+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Mid",
-   "domain": "Design Agency",
-   "url": "https://in.linkedin.com/jobs/view/figma-ninja-ui-designer-at-monsoonfish-inc-ux-ui-design-agency-4481054217",
-   "note": "",
-   "firstSeen": "2026-11-06"
-  },
-  {
    "title": "Senior AI Product Designer (UX/UI) - (5+ Years of Experience)",
    "company": "SciSpace",
    "portal": "Wellfound",
@@ -7818,7 +7818,7 @@ window.RADAR = {
    "payMinL": 34,
    "payMaxL": 50,
    "level": "Senior",
-   "domain": "B2B",
+   "domain": "AI",
    "url": "https://wellfound.com/jobs/73636-senior-product-ux-ui-designer-6-years-of-experience",
    "note": "In office",
    "firstSeen": "2026-10-24"
@@ -8135,7 +8135,7 @@ window.RADAR = {
    "level": "Senior",
    "domain": "B2B",
    "url": "https://wellfound.com/jobs/3708292-senior-ui-ux-designer",
-   "note": "Hybrid",
+   "note": "Onsite or remote",
    "firstSeen": "2026-12-10"
   },
   {
@@ -8540,23 +8540,8 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4144519-product-designer",
-   "note": "Onsite or remote",
+   "note": "Onsite or remote Bengaluru",
    "firstSeen": "2026-11-24"
-  },
-  {
-   "title": "UX/UI Designer – SCG India",
-   "company": "SCG",
-   "portal": "LinkedIn",
-   "city": "Mumbai",
-   "posted": "2026-09-23",
-   "exp": "",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Mid",
-   "domain": "",
-   "url": "https://in.linkedin.com/jobs/view/ux-ui-designer-%E2%80%93-scg-india-at-scg-4468518968",
-   "note": "",
-   "firstSeen": "2026-11-19"
   },
   {
    "title": "UI/UX Designer",
@@ -8769,6 +8754,21 @@ window.RADAR = {
    "firstSeen": "2026-12-10"
   },
   {
+   "title": "UI UX Designer",
+   "company": "Xane AI",
+   "portal": "Wellfound",
+   "city": "Gurgaon",
+   "posted": "2026-09-12",
+   "exp": "2 years",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "B2B AI",
+   "url": "https://wellfound.com/jobs/4589350-ui-ux-designer",
+   "note": "In office",
+   "firstSeen": "2026-12-12"
+  },
+  {
    "title": "Platform Product Designer",
    "company": "JazzX AI",
    "portal": "LinkedIn",
@@ -8868,7 +8868,7 @@ window.RADAR = {
    "payMinL": 30,
    "payMaxL": 35,
    "level": "Lead",
-   "domain": "B2C Products",
+   "domain": "B2C",
    "url": "https://cutshort.io/jobs/product-design-jobs-in-pune",
    "note": "In office",
    "firstSeen": "2026-12-10"
@@ -8902,21 +8902,6 @@ window.RADAR = {
    "url": "https://www.hirist.tech/j/xneeti-senior-product-designer-figmaprototyping-tools-1664608",
    "note": "",
    "firstSeen": "2026-11-06"
-  },
-  {
-   "title": "UI/ UX Designer",
-   "company": "sirrus.ai",
-   "portal": "LinkedIn",
-   "city": "Mumbai",
-   "posted": "2026-08-20",
-   "exp": "5+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "B2B SaaS AI Real Estate",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-sirrus-ai-4455694511",
-   "note": "",
-   "firstSeen": "2026-11-20"
   },
   {
    "title": "UX/UI Designer",
