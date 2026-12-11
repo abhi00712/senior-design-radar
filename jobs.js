@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-12T03:17:00+05:30",
- "previousScanAt": "2026-12-12T01:46:00+05:30",
+ "scannedAt": "2026-12-12T05:27:00+05:30",
+ "previousScanAt": "2026-12-12T03:17:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -902,10 +902,10 @@ window.RADAR = {
    "exp": "",
    "payMinL": 15,
    "payMaxL": 30,
-   "level": "Senior",
+   "level": "Mid",
    "domain": "B2B",
    "url": "https://wellfound.com/jobs/5200006-product-designer",
-   "note": "In office Bengaluru",
+   "note": "In office",
    "firstSeen": "2026-12-07"
   },
   {
@@ -1190,7 +1190,7 @@ window.RADAR = {
    "level": "Senior",
    "domain": "B2C B2B",
    "url": "https://wellfound.com/jobs/5206286-senior-product-designer-priv-controls",
-   "note": "Hybrid",
+   "note": "",
    "firstSeen": "2026-12-05"
   },
   {
@@ -1914,19 +1914,19 @@ window.RADAR = {
    "firstSeen": "2026-12-03"
   },
   {
-   "title": "UX Designer",
-   "company": "Target",
-   "portal": "Company site",
-   "city": "Bengaluru",
+   "title": "Information Experience Designer",
+   "company": "eQ Technologic",
+   "portal": "LinkedIn",
+   "city": "Pune",
    "posted": "2026-12-02",
-   "exp": "1+ yrs",
+   "exp": "",
    "payMinL": null,
    "payMaxL": null,
    "level": "Mid",
-   "domain": "Retail",
-   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/UX-Designer_R0000482200",
-   "note": "Hybrid",
-   "firstSeen": "2026-12-11"
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/information-experience-designer-at-eq-technologic-4495145581",
+   "note": "",
+   "firstSeen": "2026-12-12"
   },
   {
    "title": "Tamasha.live - UI/UX Designer",
@@ -2598,7 +2598,7 @@ window.RADAR = {
    "payMinL": 3,
    "payMaxL": 5,
    "level": "Mid",
-   "domain": "B2C B2B",
+   "domain": "",
    "url": "https://wellfound.com/jobs/5130402-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-12-12"
@@ -3532,21 +3532,6 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/product-designer-at-namma-yatri-4483889467",
    "note": "",
    "firstSeen": "2026-11-28"
-  },
-  {
-   "title": "Director of Product Design (B2C)",
-   "company": "TalentXO",
-   "portal": "Cutshort",
-   "city": "Bengaluru",
-   "posted": "2026-11-24",
-   "exp": "12-15 years",
-   "payMinL": 50,
-   "payMaxL": 60,
-   "level": "Staff",
-   "domain": "B2C Product",
-   "url": "https://cutshort.io/jobs/product-design-jobs",
-   "note": "",
-   "firstSeen": "2026-12-12"
   },
   {
    "title": "Senior Product Designer",
@@ -4709,7 +4694,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-11-16",
-   "exp": "4-8 years",
+   "exp": "4 - 8 years",
    "payMinL": 10,
    "payMaxL": 14,
    "level": "Senior",
@@ -4955,7 +4940,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2B",
    "url": "https://wellfound.com/jobs/5081939-founding-product-designer",
-   "note": "In office Bengaluru",
+   "note": "In office",
    "firstSeen": "2026-11-16"
   },
   {
@@ -7809,6 +7794,21 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
+   "title": "Figma Ninja - UI Designer",
+   "company": "Monsoonfish Inc. UX & UI Design agency",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-10-24",
+   "exp": "2+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "Design Agency",
+   "url": "https://in.linkedin.com/jobs/view/figma-ninja-ui-designer-at-monsoonfish-inc-ux-ui-design-agency-4481054217",
+   "note": "",
+   "firstSeen": "2026-12-12"
+  },
+  {
    "title": "Senior AI Product Designer (UX/UI) - (5+ Years of Experience)",
    "company": "SciSpace",
    "portal": "Wellfound",
@@ -7818,7 +7818,7 @@ window.RADAR = {
    "payMinL": 34,
    "payMaxL": 50,
    "level": "Senior",
-   "domain": "AI",
+   "domain": "B2B",
    "url": "https://wellfound.com/jobs/73636-senior-product-ux-ui-designer-6-years-of-experience",
    "note": "In office",
    "firstSeen": "2026-10-24"
@@ -8135,7 +8135,7 @@ window.RADAR = {
    "level": "Senior",
    "domain": "B2B",
    "url": "https://wellfound.com/jobs/3708292-senior-ui-ux-designer",
-   "note": "Onsite or remote",
+   "note": "Hybrid",
    "firstSeen": "2026-12-10"
   },
   {
@@ -8540,7 +8540,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4144519-product-designer",
-   "note": "Onsite or remote Bengaluru",
+   "note": "Onsite or remote",
    "firstSeen": "2026-11-24"
   },
   {
@@ -8549,7 +8549,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Mumbai",
    "posted": "2026-09-22",
-   "exp": "1 year",
+   "exp": "1 yr",
    "payMinL": 1.8,
    "payMaxL": 3,
    "level": "Mid",
@@ -8765,7 +8765,22 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2B AI",
    "url": "https://wellfound.com/jobs/4589350-ui-ux-designer",
-   "note": "In office",
+   "note": "In office Gurgaon",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "title": "UI/UX Designer",
+   "company": "Artikate Studio",
+   "portal": "Wellfound",
+   "city": "Gurgaon",
+   "posted": "2026-09-12",
+   "exp": "1 year",
+   "payMinL": 2.4,
+   "payMaxL": 4.8,
+   "level": "Mid",
+   "domain": "Engineering",
+   "url": "https://wellfound.com/jobs/4681308-ui-ux-designer",
+   "note": "Remote Everywhere",
    "firstSeen": "2026-12-12"
   },
   {
@@ -8868,9 +8883,9 @@ window.RADAR = {
    "payMinL": 30,
    "payMaxL": 35,
    "level": "Lead",
-   "domain": "B2C",
+   "domain": "B2C Products",
    "url": "https://cutshort.io/jobs/product-design-jobs-in-pune",
-   "note": "In office",
+   "note": "Profitable",
    "firstSeen": "2026-12-10"
   },
   {
@@ -8902,6 +8917,21 @@ window.RADAR = {
    "url": "https://www.hirist.tech/j/xneeti-senior-product-designer-figmaprototyping-tools-1664608",
    "note": "",
    "firstSeen": "2026-11-06"
+  },
+  {
+   "title": "UI/ UX Designer",
+   "company": "sirrus.ai",
+   "portal": "LinkedIn",
+   "city": "Mumbai",
+   "posted": "2026-08-20",
+   "exp": "5+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "B2B SaaS AI Real Estate",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-sirrus-ai-4455694511",
+   "note": "",
+   "firstSeen": "2026-12-12"
   },
   {
    "title": "UX/UI Designer",
