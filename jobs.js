@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-13T00:34:00+05:30",
- "previousScanAt": "2026-12-12T05:27:00+05:30",
+ "scannedAt": "2026-12-13T02:00:00+05:30",
+ "previousScanAt": "2026-12-13T00:34:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -44,7 +44,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-12-11",
-   "exp": "4 yrs",
+   "exp": "4 years",
    "payMinL": 35,
    "payMaxL": 40,
    "level": "Senior",
@@ -609,6 +609,21 @@ window.RADAR = {
    "firstSeen": "2026-12-13"
   },
   {
+   "title": "Senior Product Designer",
+   "company": "All Time Plastics Limited",
+   "portal": "LinkedIn",
+   "city": "Mumbai",
+   "posted": "2026-12-09",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-all-time-plastics-limited-4497910602",
+   "note": "",
+   "firstSeen": "2026-12-13"
+  },
+  {
    "title": "Product Designer",
    "company": "Staple",
    "portal": "Wellfound",
@@ -727,6 +742,21 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/senior-user-experience-designer-at-radiant-systems-inc-4499041626",
    "note": "",
    "firstSeen": "2026-12-09"
+  },
+  {
+   "title": "Senior Product Specialist- Business Experience Designer",
+   "company": "Deloitte",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-12-08",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "Consulting",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-specialist-business-experience-designer-at-deloitte-4479972879",
+   "note": "In office",
+   "firstSeen": "2026-12-13"
   },
   {
    "title": "Lead Product Designer",
@@ -932,7 +962,7 @@ window.RADAR = {
    "exp": "",
    "payMinL": 15,
    "payMaxL": 30,
-   "level": "Senior",
+   "level": "Mid",
    "domain": "B2B",
    "url": "https://wellfound.com/jobs/5200006-product-designer",
    "note": "In office",
@@ -1629,6 +1659,21 @@ window.RADAR = {
    "firstSeen": "2026-12-08"
   },
   {
+   "title": "AI interaction designer",
+   "company": "Infosys",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-12-03",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "AI",
+   "url": "https://in.linkedin.com/jobs/view/ai-interaction-designer-at-infosys-4489061843",
+   "note": "Hybrid",
+   "firstSeen": "2026-12-13"
+  },
+  {
    "title": "UX Designer",
    "company": "Metaforms",
    "portal": "Wellfound",
@@ -1957,6 +2002,21 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/information-experience-designer-at-eq-technologic-4495145581",
    "note": "",
    "firstSeen": "2026-12-12"
+  },
+  {
+   "title": "UX Designer",
+   "company": "Target",
+   "portal": "Company site",
+   "city": "Bengaluru",
+   "posted": "2026-12-02",
+   "exp": "1+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "Retail",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/UX-Designer_R0000482200",
+   "note": "",
+   "firstSeen": "2026-12-13"
   },
   {
    "title": "Tamasha.live - UI/UX Designer",
@@ -4724,7 +4784,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-11-16",
-   "exp": "5 yrs",
+   "exp": "4 - 8 years",
    "payMinL": 10,
    "payMaxL": 14,
    "level": "Senior",
@@ -4979,13 +5039,13 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Mumbai",
    "posted": "2026-11-15",
-   "exp": "4 years",
+   "exp": "4 yrs",
    "payMinL": 30,
    "payMaxL": 40,
    "level": "Senior",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/3844533-senior-product-designer-shaadi-com-b2c-industry-only",
-   "note": "In office Mumbai",
+   "note": "In office,Mumbai",
    "firstSeen": "2026-12-13"
   },
   {
@@ -7904,7 +7964,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Hyderabad",
    "posted": "2026-10-10",
-   "exp": "1 yr",
+   "exp": "1 year",
    "payMinL": 3,
    "payMaxL": 9,
    "level": "Senior",
@@ -8270,7 +8330,7 @@ window.RADAR = {
    "level": "Lead",
    "domain": "B2B",
    "url": "https://wellfound.com/jobs/4779170-lead-product-designer",
-   "note": "In office Pune",
+   "note": "In office",
    "firstSeen": "2026-11-06"
   },
   {
@@ -8330,7 +8390,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4144519-product-designer",
-   "note": "Onsite or remote",
+   "note": "Hybrid",
    "firstSeen": "2026-11-24"
   },
   {
@@ -8345,7 +8405,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4754617-ui-ux-designer",
-   "note": "In office",
+   "note": "In office,Mumbai",
    "firstSeen": "2026-11-06"
   },
   {
@@ -8529,34 +8589,34 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
+   "title": "Senior Product Designer",
+   "company": "Xometry",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-09-14",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-xometry-4461334468",
+   "note": "",
+   "firstSeen": "2026-12-13"
+  },
+  {
    "title": "Product Designer",
    "company": "AM:PM Network",
    "portal": "Wellfound",
    "city": "Mumbai",
    "posted": "2026-09-13",
-   "exp": "1 year",
+   "exp": "1 yr",
    "payMinL": 6,
    "payMaxL": 7,
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4316320-product-designer",
-   "note": "In office Mumbai",
+   "note": "In office,Mumbai",
    "firstSeen": "2026-12-13"
-  },
-  {
-   "title": "UI UX Designer",
-   "company": "Xane AI",
-   "portal": "Wellfound",
-   "city": "Gurgaon",
-   "posted": "2026-09-12",
-   "exp": "2 yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Mid",
-   "domain": "B2B",
-   "url": "https://wellfound.com/jobs/4589350-ui-ux-designer",
-   "note": "In office",
-   "firstSeen": "2026-12-12"
   },
   {
    "title": "Platform Product Designer",
@@ -8658,7 +8718,7 @@ window.RADAR = {
    "payMinL": 15,
    "payMaxL": 20,
    "level": "Senior",
-   "domain": "B2C B2B",
+   "domain": "B2B",
    "url": "https://wellfound.com/jobs/747214-senior-product-designer",
    "note": "In office",
    "firstSeen": "2026-10-01"
