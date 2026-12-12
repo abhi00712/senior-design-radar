@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-13T02:00:00+05:30",
- "previousScanAt": "2026-12-13T00:34:00+05:30",
+ "scannedAt": "2026-12-13T04:04:00+05:30",
+ "previousScanAt": "2026-12-13T02:00:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -1245,8 +1245,8 @@ window.RADAR = {
    "city": "Delhi",
    "posted": "2026-12-04",
    "exp": "",
-   "payMinL": null,
-   "payMaxL": null,
+   "payMinL": 46,
+   "payMaxL": 46,
    "level": "Senior",
    "domain": "B2C B2B",
    "url": "https://wellfound.com/jobs/5206286-senior-product-designer-priv-controls",
@@ -5045,7 +5045,7 @@ window.RADAR = {
    "level": "Senior",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/3844533-senior-product-designer-shaadi-com-b2c-industry-only",
-   "note": "In office,Mumbai",
+   "note": "In office Mumbai",
    "firstSeen": "2026-12-13"
   },
   {
@@ -7649,7 +7649,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Bengaluru",
    "posted": "2026-10-23",
-   "exp": "5+ years",
+   "exp": "5 years",
    "payMinL": 34,
    "payMaxL": 50,
    "level": "Senior",
@@ -7964,7 +7964,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Hyderabad",
    "posted": "2026-10-10",
-   "exp": "1 year",
+   "exp": "1 yr",
    "payMinL": 3,
    "payMaxL": 9,
    "level": "Senior",
@@ -8384,7 +8384,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Bengaluru",
    "posted": "2026-09-24",
-   "exp": "2 years",
+   "exp": "2 yrs",
    "payMinL": 30,
    "payMaxL": 80,
    "level": "Mid",
@@ -8392,6 +8392,21 @@ window.RADAR = {
    "url": "https://wellfound.com/jobs/4144519-product-designer",
    "note": "Hybrid",
    "firstSeen": "2026-11-24"
+  },
+  {
+   "title": "UX/UI Designer – SCG India",
+   "company": "SCG",
+   "portal": "LinkedIn",
+   "city": "Mumbai",
+   "posted": "2026-09-23",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/ux-ui-designer-%E2%80%93-scg-india-at-scg-4468518968",
+   "note": "",
+   "firstSeen": "2026-12-13"
   },
   {
    "title": "UI/UX Designer",
@@ -8405,7 +8420,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4754617-ui-ux-designer",
-   "note": "In office,Mumbai",
+   "note": "In office",
    "firstSeen": "2026-11-06"
   },
   {
@@ -8615,7 +8630,7 @@ window.RADAR = {
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4316320-product-designer",
-   "note": "In office,Mumbai",
+   "note": "In office Mumbai",
    "firstSeen": "2026-12-13"
   },
   {
@@ -8718,7 +8733,7 @@ window.RADAR = {
    "payMinL": 15,
    "payMaxL": 20,
    "level": "Senior",
-   "domain": "B2B",
+   "domain": "B2C",
    "url": "https://wellfound.com/jobs/747214-senior-product-designer",
    "note": "In office",
    "firstSeen": "2026-10-01"
