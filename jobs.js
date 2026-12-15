@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-15T03:27:00+05:30",
- "previousScanAt": "2026-12-15T01:42:00+05:30",
+ "scannedAt": "2026-12-15T07:46:00+05:30",
+ "previousScanAt": "2026-12-15T03:27:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -194,7 +194,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-12-11",
-   "exp": "4 yrs",
+   "exp": "4 years",
    "payMinL": 35,
    "payMaxL": 40,
    "level": "Mid",
@@ -772,6 +772,21 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-all-time-plastics-limited-4497910602",
    "note": "",
    "firstSeen": "2026-12-13"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Corivo Tech India",
+   "portal": "LinkedIn",
+   "city": "Hyderabad",
+   "posted": "2026-12-09",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-corivo-tech-india-4499958414",
+   "note": "",
+   "firstSeen": "2026-12-15"
   },
   {
    "title": "Product Designer",
@@ -1415,7 +1430,7 @@ window.RADAR = {
    "level": "Senior",
    "domain": "B2C B2B",
    "url": "https://wellfound.com/jobs/5206286-senior-product-designer-priv-controls",
-   "note": "Hybrid",
+   "note": "",
    "firstSeen": "2026-12-05"
   },
   {
@@ -4904,7 +4919,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-11-16",
-   "exp": "4-8 yrs",
+   "exp": "4 - 8 years",
    "payMinL": 10,
    "payMaxL": 14,
    "level": "Senior",
@@ -7458,9 +7473,9 @@ window.RADAR = {
    "payMinL": null,
    "payMaxL": null,
    "level": "Senior",
-   "domain": "B2B AI",
+   "domain": "B2B",
    "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-cloudsek-4482216857",
-   "note": "",
+   "note": "In office",
    "firstSeen": "2026-10-28"
   },
   {
@@ -7514,7 +7529,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Bengaluru",
    "posted": "2026-10-23",
-   "exp": "5+ yrs",
+   "exp": "5 years",
    "payMinL": 34,
    "payMaxL": 50,
    "level": "Senior",
@@ -7537,6 +7552,21 @@ window.RADAR = {
    "url": "https://www.hirist.tech/j/accellor-senior-uiux-designer-figma-1679811",
    "note": "",
    "firstSeen": "2026-11-06"
+  },
+  {
+   "title": "Senior UX/CX Designer",
+   "company": "Optum India",
+   "portal": "LinkedIn",
+   "city": "Gurgaon",
+   "posted": "2026-10-23",
+   "exp": "7+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "Healthcare",
+   "url": "https://in.linkedin.com/jobs/view/senior-ux-cx-designer-at-optum-india-4482860270",
+   "note": "Hybrid",
+   "firstSeen": "2026-12-15"
   },
   {
    "title": "Product Designer",
@@ -7593,7 +7623,7 @@ window.RADAR = {
    "payMinL": 12,
    "payMaxL": 18,
    "level": "Mid",
-   "domain": "Mobile Products",
+   "domain": "Mobile",
    "url": "https://wellfound.com/jobs/4869603-product-designer-part-time-contract",
    "note": "Remote",
    "firstSeen": "2026-11-06"
@@ -8154,21 +8184,6 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
-   "title": "Product Designer – Intelligent CRM Platform",
-   "company": "Leadrat Real Estate CRM - Dubai | India",
-   "portal": "LinkedIn",
-   "city": "Hyderabad",
-   "posted": "2026-09-29",
-   "exp": "4–8 yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Mid",
-   "domain": "B2B SaaS",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-%E2%80%93-intelligent-crm-platform-at-leadrat-real-estate-crm-dubai-india-4473200017",
-   "note": "Hybrid",
-   "firstSeen": "2026-12-15"
-  },
-  {
    "title": "Lead Product Designer",
    "company": "talentxo",
    "portal": "Wellfound",
@@ -8409,6 +8424,21 @@ window.RADAR = {
    "firstSeen": "2026-10-02"
   },
   {
+   "title": "Lead Product Designer (Manager)",
+   "company": "Whatfix",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-09-17",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Lead",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/lead-product-designer-manager-at-whatfix-4467168998",
+   "note": "",
+   "firstSeen": "2026-12-15"
+  },
+  {
    "title": "Senior Product Designer",
    "company": "Eloelo",
    "portal": "LinkedIn",
@@ -8463,7 +8493,7 @@ window.RADAR = {
    "payMinL": 2.4,
    "payMaxL": 4.8,
    "level": "Mid",
-   "domain": "B2B",
+   "domain": "",
    "url": "https://wellfound.com/jobs/4681308-ui-ux-designer",
    "note": "Remote",
    "firstSeen": "2026-12-15"
@@ -8643,9 +8673,9 @@ window.RADAR = {
    "payMinL": 30,
    "payMaxL": 35,
    "level": "Lead",
-   "domain": "B2C",
+   "domain": "B2C Products",
    "url": "https://cutshort.io/job/pune-product-design-lead-design-systems-usability-b2c-at-talentxo-123464",
-   "note": "In office",
+   "note": "Profitable",
    "firstSeen": "2026-12-14"
   },
   {
@@ -8679,6 +8709,21 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
+   "title": "UI/ UX Designer",
+   "company": "sirrus.ai",
+   "portal": "LinkedIn",
+   "city": "Mumbai",
+   "posted": "2026-08-20",
+   "exp": "5+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "B2B SaaS AI Real Estate",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-sirrus-ai-4455694511",
+   "note": "",
+   "firstSeen": "2026-12-15"
+  },
+  {
    "title": "UX/UI Designer",
    "company": "Apple",
    "portal": "LinkedIn",
@@ -8692,6 +8737,21 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/ux-ui-designer-at-apple-4454938841",
    "note": "",
    "firstSeen": "2026-12-07"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Sarvam",
+   "portal": "LinkedIn",
+   "city": "Bengaluru",
+   "posted": "2026-08-19",
+   "exp": "4+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "AI",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-sarvam-4456176299",
+   "note": "",
+   "firstSeen": "2026-12-15"
   }
  ]
 };
