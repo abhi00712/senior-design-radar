@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-16T06:29:00+05:30",
- "previousScanAt": "2026-12-16T05:25:00+05:30",
+ "scannedAt": "2026-12-16T08:15:00+05:30",
+ "previousScanAt": "2026-12-16T06:29:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -21,6 +21,21 @@ window.RADAR = {
    "domain": "B2B SaaS",
    "url": "https://in.linkedin.com/jobs/view/product-designer-plg-at-zendesk-4501100244",
    "note": "Hybrid",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "title": "PRODUCT DESIGNER L2",
+   "company": "Wipro",
+   "portal": "LinkedIn",
+   "city": "Hyderabad",
+   "posted": "2026-12-16",
+   "exp": "5-8 yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Lead",
+   "domain": "Digital Transformation",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-l2-at-wipro-4503001635",
+   "note": "",
    "firstSeen": "2026-12-16"
   },
   {
@@ -2364,21 +2379,6 @@ window.RADAR = {
    "firstSeen": "2026-12-12"
   },
   {
-   "title": "UX Designer",
-   "company": "Target",
-   "portal": "Company site",
-   "city": "Bengaluru",
-   "posted": "2026-12-02",
-   "exp": "1+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Mid",
-   "domain": "Retail",
-   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/UX-Designer_R0000482200",
-   "note": "Hybrid",
-   "firstSeen": "2026-12-14"
-  },
-  {
    "title": "Tamasha.live - UI/UX Designer",
    "company": "Tamasha.live",
    "portal": "LinkedIn",
@@ -3022,21 +3022,6 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/engineer-ii-product-design-at-copeland-4470153327",
    "note": "",
    "firstSeen": "2026-12-06"
-  },
-  {
-   "title": "Senior Interaction Designer",
-   "company": "NVIDIA",
-   "portal": "LinkedIn",
-   "city": "Pune",
-   "posted": "2026-11-28",
-   "exp": "8+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Gaming",
-   "url": "https://in.linkedin.com/jobs/view/senior-interaction-designer-at-nvidia-4479636836",
-   "note": "",
-   "firstSeen": "2026-11-06"
   },
   {
    "title": "Product Design / Product Engineer/ Specialist",
@@ -4124,11 +4109,11 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Hyderabad",
    "posted": "2026-11-22",
-   "exp": "1 yr",
+   "exp": "1 year",
    "payMinL": 3,
    "payMaxL": 5,
    "level": "Mid",
-   "domain": "B2B B2C",
+   "domain": "",
    "url": "https://wellfound.com/jobs/5130402-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-12-12"
@@ -4319,11 +4304,11 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Hyderabad",
    "posted": "2026-11-20",
-   "exp": "1 yr",
+   "exp": "1 year",
    "payMinL": null,
    "payMaxL": null,
    "level": "Mid",
-   "domain": "B2B B2C",
+   "domain": "B2C B2B",
    "url": "https://wellfound.com/jobs/5126930-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-11-21"
@@ -5069,7 +5054,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-11-16",
-   "exp": "5 years",
+   "exp": "4 - 8 years",
    "payMinL": 10,
    "payMaxL": 14,
    "level": "Senior",
@@ -7565,7 +7550,7 @@ window.RADAR = {
    "level": "Senior",
    "domain": "B2B",
    "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-cloudsek-4482216857",
-   "note": "",
+   "note": "In office",
    "firstSeen": "2026-10-28"
   },
   {
@@ -7749,6 +7734,21 @@ window.RADAR = {
    "firstSeen": "2026-12-09"
   },
   {
+   "title": "Senior Interaction Designer",
+   "company": "NVIDIA",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-10-16",
+   "exp": "8+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "Gaming",
+   "url": "https://in.linkedin.com/jobs/view/senior-interaction-designer-at-nvidia-4479636836",
+   "note": "",
+   "firstSeen": "2026-11-06"
+  },
+  {
    "title": "Senior Product Designer - Figma",
    "company": "Stellaspire",
    "portal": "Hirist",
@@ -7867,21 +7867,6 @@ window.RADAR = {
    "url": "https://www.hirist.tech/j/incedo-senior-uiux-designer-1678513",
    "note": "",
    "firstSeen": "2026-11-06"
-  },
-  {
-   "title": "UI/UX Designer/Trainer",
-   "company": "Global Industrial Company",
-   "portal": "LinkedIn",
-   "city": "Mumbai",
-   "posted": "2026-10-14",
-   "exp": "5 yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Industrial Equipment",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-trainer-at-global-industrial-company-4479543072",
-   "note": "Mumbai needs coding",
-   "firstSeen": "2026-12-04"
   },
   {
    "title": "Product Designer - Figma",
@@ -8358,7 +8343,7 @@ window.RADAR = {
    "payMinL": 1.8,
    "payMaxL": 3,
    "level": "Mid",
-   "domain": "B2C",
+   "domain": "Fintech",
    "url": "https://wellfound.com/jobs/4754617-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-11-06"
