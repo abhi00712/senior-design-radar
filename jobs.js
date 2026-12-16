@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-16T05:25:00+05:30",
- "previousScanAt": "2026-12-15T07:46:00+05:30",
+ "scannedAt": "2026-12-16T06:29:00+05:30",
+ "previousScanAt": "2026-12-16T05:25:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -8,6 +8,21 @@ window.RADAR = {
   "Company career pages"
  ],
  "jobs": [
+  {
+   "title": "Product Designer (PLG)",
+   "company": "Zendesk",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-12-16",
+   "exp": "3-6 yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Mid",
+   "domain": "B2B SaaS",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-plg-at-zendesk-4501100244",
+   "note": "Hybrid",
+   "firstSeen": "2026-12-16"
+  },
   {
    "title": "Senior Analyst - UX Designer",
    "company": "eClerx",
@@ -157,6 +172,21 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/tech-lead-software-development-engineering-ui-ux-designer-developer-at-fiserv-4501838897",
    "note": "needs coding",
    "firstSeen": "2026-12-16"
+  },
+  {
+   "title": "Senior Product Design Engineer",
+   "company": "Emerson",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-12-15",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-design-engineer-at-emerson-4493636476",
+   "note": "needs coding",
+   "firstSeen": "2026-12-12"
   },
   {
    "title": "Manager, Product Design",
@@ -2994,6 +3024,21 @@ window.RADAR = {
    "firstSeen": "2026-12-06"
   },
   {
+   "title": "Senior Interaction Designer",
+   "company": "NVIDIA",
+   "portal": "LinkedIn",
+   "city": "Pune",
+   "posted": "2026-11-28",
+   "exp": "8+ yrs",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "Gaming",
+   "url": "https://in.linkedin.com/jobs/view/senior-interaction-designer-at-nvidia-4479636836",
+   "note": "",
+   "firstSeen": "2026-11-06"
+  },
+  {
    "title": "Product Design / Product Engineer/ Specialist",
    "company": "Cummins India",
    "portal": "LinkedIn",
@@ -4074,21 +4119,6 @@ window.RADAR = {
    "firstSeen": "2026-12-06"
   },
   {
-   "title": "Senior Product Design Engineer",
-   "company": "Emerson",
-   "portal": "LinkedIn",
-   "city": "Pune",
-   "posted": "2026-11-23",
-   "exp": "",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-design-engineer-at-emerson-4493636476",
-   "note": "needs coding",
-   "firstSeen": "2026-12-12"
-  },
-  {
    "title": "UI/UX Designer",
    "company": "CredxHire",
    "portal": "Wellfound",
@@ -4098,7 +4128,7 @@ window.RADAR = {
    "payMinL": 3,
    "payMaxL": 5,
    "level": "Mid",
-   "domain": "",
+   "domain": "B2B B2C",
    "url": "https://wellfound.com/jobs/5130402-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-12-12"
@@ -4293,7 +4323,7 @@ window.RADAR = {
    "payMinL": null,
    "payMaxL": null,
    "level": "Mid",
-   "domain": "B2C B2B",
+   "domain": "B2B B2C",
    "url": "https://wellfound.com/jobs/5126930-ui-ux-designer",
    "note": "In office",
    "firstSeen": "2026-11-21"
@@ -5039,7 +5069,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-11-16",
-   "exp": "4 - 8 years",
+   "exp": "5 years",
    "payMinL": 10,
    "payMaxL": 14,
    "level": "Senior",
@@ -7535,7 +7565,7 @@ window.RADAR = {
    "level": "Senior",
    "domain": "B2B",
    "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-cloudsek-4482216857",
-   "note": "In office",
+   "note": "",
    "firstSeen": "2026-10-28"
   },
   {
@@ -7717,21 +7747,6 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/ux-designer-bangalore-hsr-layout-at-trisys-4480583836",
    "note": "",
    "firstSeen": "2026-12-09"
-  },
-  {
-   "title": "Senior Interaction Designer",
-   "company": "NVIDIA",
-   "portal": "LinkedIn",
-   "city": "Pune",
-   "posted": "2026-10-16",
-   "exp": "8+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Gaming",
-   "url": "https://in.linkedin.com/jobs/view/senior-interaction-designer-at-nvidia-4479636836",
-   "note": "",
-   "firstSeen": "2026-11-06"
   },
   {
    "title": "Senior Product Designer - Figma",
@@ -8319,21 +8334,6 @@ window.RADAR = {
    "firstSeen": "2026-10-02"
   },
   {
-   "title": "Senior product designer Tier 1 design institute only B2C",
-   "company": "Staffnixcom",
-   "portal": "Cutshort",
-   "city": "Pune",
-   "posted": "2026-09-25",
-   "exp": "5 - 8 years",
-   "payMinL": 27,
-   "payMaxL": 30,
-   "level": "Senior",
-   "domain": "B2C",
-   "url": "https://cutshort.io/job/pune-senior-product-designer-tier-1-design-institute-only-b2c-at-staffnixcom-123459",
-   "note": "Bootstrapped · Recruiter",
-   "firstSeen": "2026-12-14"
-  },
-  {
    "title": "UX/UI Designer – SCG India",
    "company": "SCG",
    "portal": "LinkedIn",
@@ -8347,21 +8347,6 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/ux-ui-designer-%E2%80%93-scg-india-at-scg-4468518968",
    "note": "",
    "firstSeen": "2026-12-13"
-  },
-  {
-   "title": "Lead Product Designer Tier 1 design institute only B2C experience",
-   "company": "Staffnixcom",
-   "portal": "Cutshort",
-   "city": "Pune",
-   "posted": "2026-09-23",
-   "exp": "6 - 8 years",
-   "payMinL": 27,
-   "payMaxL": 30,
-   "level": "Lead",
-   "domain": "B2C",
-   "url": "https://cutshort.io/job/pune-lead-product-designer-tier-1-design-institute-only-b2c-experience-at-staffnixcom-123460",
-   "note": "Bootstrapped F2F interview · Recruiter",
-   "firstSeen": "2026-12-14"
   },
   {
    "title": "UI/UX Designer",
@@ -8553,7 +8538,7 @@ window.RADAR = {
    "payMinL": 2.4,
    "payMaxL": 4.8,
    "level": "Mid",
-   "domain": "B2B",
+   "domain": "",
    "url": "https://wellfound.com/jobs/4681308-ui-ux-designer",
    "note": "Remote",
    "firstSeen": "2026-12-15"
@@ -8619,21 +8604,6 @@ window.RADAR = {
    "firstSeen": "2026-10-01"
   },
   {
-   "title": "Product Designer Tier 1 design institute only",
-   "company": "Staffnixcom",
-   "portal": "Cutshort",
-   "city": "Pune",
-   "posted": "2026-09-08",
-   "exp": "1 - 4 years",
-   "payMinL": 20,
-   "payMaxL": 21,
-   "level": "Mid",
-   "domain": "B2C",
-   "url": "https://cutshort.io/job/pune-product-designer-tier-1-design-institute-only-at-staffnixcom-123457",
-   "note": "Bootstrapped · Recruiter",
-   "firstSeen": "2026-12-14"
-  },
-  {
    "title": "Interaction Designer",
    "company": "Observe.AI",
    "portal": "Company site",
@@ -8679,36 +8649,6 @@ window.RADAR = {
    "firstSeen": "2026-12-06"
   },
   {
-   "title": "Lead Product Designer Tier 1 Design college only",
-   "company": "Staffnixcom",
-   "portal": "Cutshort",
-   "city": "Pune",
-   "posted": "2026-08-27",
-   "exp": "5 - 8 years",
-   "payMinL": 37,
-   "payMaxL": 44,
-   "level": "Lead",
-   "domain": "B2C",
-   "url": "https://cutshort.io/job/pune-lead-product-designer-tier-1-design-college-only-at-staffnixcom-123462",
-   "note": "Bootstrapped · Recruiter",
-   "firstSeen": "2026-12-14"
-  },
-  {
-   "title": "Senior Product designer Top b2c product company Design Degree",
-   "company": "Staffnixcom",
-   "portal": "Cutshort",
-   "city": "Pune",
-   "posted": "2026-08-25",
-   "exp": "5 - 7 years",
-   "payMinL": 27,
-   "payMaxL": 30,
-   "level": "Senior",
-   "domain": "B2C",
-   "url": "https://cutshort.io/job/pune-senior-product-designer-top-b2c-product-company-design-degree-at-staffnixcom-123463",
-   "note": "Bootstrapped Female only · Recruiter",
-   "firstSeen": "2026-12-14"
-  },
-  {
    "title": "Product Design Lead (Design Systems, Usability, B2C)",
    "company": "TalentXO",
    "portal": "Cutshort",
@@ -8719,9 +8659,9 @@ window.RADAR = {
    "payMaxL": 35,
    "level": "Lead",
    "domain": "B2C",
-   "url": "https://cutshort.io/job/pune-product-design-lead-design-systems-usability-b2c-at-talentxo-123464",
+   "url": "https://cutshort.io/jobs/product-design-jobs-in-pune",
    "note": "Profitable",
-   "firstSeen": "2026-12-14"
+   "firstSeen": "2026-12-16"
   },
   {
    "title": "Senior Product Designer",
