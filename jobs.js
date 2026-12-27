@@ -1,6 +1,6 @@
 window.RADAR = {
- "scannedAt": "2026-12-26T16:08:00+05:30",
- "previousScanAt": "2026-12-25T16:43:00+05:30",
+ "scannedAt": "2026-12-27T16:21:00+05:30",
+ "previousScanAt": "2026-12-26T16:08:00+05:30",
  "sources": [
   "LinkedIn",
   "Wellfound",
@@ -374,7 +374,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Bengaluru",
    "posted": "2026-12-23",
-   "exp": "2 yrs",
+   "exp": "3 yrs",
    "payMinL": null,
    "payMaxL": null,
    "level": "Mid",
@@ -1634,7 +1634,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-12-11",
-   "exp": "4 years",
+   "exp": "4 yrs",
    "payMinL": 35,
    "payMaxL": 40,
    "level": "Mid",
@@ -2649,21 +2649,6 @@ window.RADAR = {
    "firstSeen": "2026-12-07"
   },
   {
-   "title": "Principal Product Designer",
-   "company": "Kapiva Ayurveda",
-   "portal": "Cutshort",
-   "city": "Bengaluru",
-   "posted": "2026-12-06",
-   "exp": "5-9 yrs",
-   "payMinL": 20,
-   "payMaxL": 30,
-   "level": "Staff",
-   "domain": "Health tech",
-   "url": "https://cutshort.io/jobs/product-design-jobs",
-   "note": "In office",
-   "firstSeen": "2026-12-26"
-  },
-  {
    "title": "Product Designer",
    "company": "Manufex",
    "portal": "Wellfound",
@@ -2909,7 +2894,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Delhi",
    "posted": "2026-12-04",
-   "exp": "3+ yrs",
+   "exp": "",
    "payMinL": null,
    "payMaxL": null,
    "level": "Senior",
@@ -3607,21 +3592,6 @@ window.RADAR = {
    "url": "https://in.linkedin.com/jobs/view/customer-ixd-ux-designer-senior-at-ey-4488632520",
    "note": "Hybrid",
    "firstSeen": "2026-12-19"
-  },
-  {
-   "title": "UX Designer",
-   "company": "Target",
-   "portal": "Company site",
-   "city": "Bengaluru",
-   "posted": "2026-12-02",
-   "exp": "1+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Mid",
-   "domain": "Retail",
-   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/UX-Designer_R0000482200",
-   "note": "",
-   "firstSeen": "2026-12-22"
   },
   {
    "title": "Tamasha.live - UI/UX Designer",
@@ -4964,13 +4934,13 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Hyderabad",
    "posted": "2026-11-24",
-   "exp": "1 year",
+   "exp": "1 yr",
    "payMinL": 3,
    "payMaxL": 5,
    "level": "Mid",
-   "domain": "B2B",
+   "domain": "",
    "url": "https://wellfound.com/jobs/5130402-ui-ux-designer",
-   "note": "In office",
+   "note": "In office Hyderabad",
    "firstSeen": "2026-12-24"
   },
   {
@@ -5874,21 +5844,6 @@ window.RADAR = {
    "firstSeen": "2026-11-25"
   },
   {
-   "title": "Senior Product Designer",
-   "company": "CloudSEK",
-   "portal": "Wellfound",
-   "city": "Bengaluru",
-   "posted": "2026-11-18",
-   "exp": "",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "B2B AI",
-   "url": "https://wellfound.com/jobs/4897682-senior-product-designer",
-   "note": "In office",
-   "firstSeen": "2026-12-18"
-  },
-  {
    "title": "UX Designer",
    "company": "Xurrent",
    "portal": "LinkedIn",
@@ -6134,7 +6089,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Gurgaon",
    "posted": "2026-11-16",
-   "exp": "5 years",
+   "exp": "4-8 yrs",
    "payMinL": 10,
    "payMaxL": 14,
    "level": "Senior",
@@ -6395,7 +6350,7 @@ window.RADAR = {
    "level": "Senior",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/3844533-senior-product-designer-shaadi-com-b2c-industry-only",
-   "note": "In office",
+   "note": "In office Mumbai",
    "firstSeen": "2026-12-13"
   },
   {
@@ -6819,21 +6774,6 @@ window.RADAR = {
    "firstSeen": "2026-11-16"
   },
   {
-   "title": "Senior UX Designer",
-   "company": "Arctic Wolf",
-   "portal": "LinkedIn",
-   "city": "Bengaluru",
-   "posted": "2026-11-11",
-   "exp": "3+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Cybersecurity",
-   "url": "https://in.linkedin.com/jobs/view/senior-ux-designer-at-arctic-wolf-4488693223",
-   "note": "In office",
-   "firstSeen": "2026-11-11"
-  },
-  {
    "title": "uiux designer",
    "company": "Swa:aha",
    "portal": "LinkedIn",
@@ -6846,21 +6786,6 @@ window.RADAR = {
    "domain": "Wellness",
    "url": "https://in.linkedin.com/jobs/view/uiux-designer-at-swa-aha-4487893858",
    "note": "",
-   "firstSeen": "2026-11-11"
-  },
-  {
-   "title": "UI/UX Designer - Prototypes, Wireframing, Adobe XD",
-   "company": "Violet Info",
-   "portal": "LinkedIn",
-   "city": "Mumbai",
-   "posted": "2026-11-11",
-   "exp": "",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Mid",
-   "domain": "Digital Products",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-prototypes-wireframing-adobe-xd-at-violet-info-4488658956",
-   "note": "Recruiter",
    "firstSeen": "2026-11-11"
   },
   {
@@ -6877,81 +6802,6 @@ window.RADAR = {
    "url": "https://www.instahyre.com/job-458296-founding-product-designer-at-valo-gurgaon/",
    "note": "Hybrid",
    "firstSeen": "2026-11-11"
-  },
-  {
-   "title": "Digital Product and Service Design Consultant",
-   "company": "Infosys",
-   "portal": "LinkedIn",
-   "city": "Bengaluru",
-   "posted": "2026-11-11",
-   "exp": "2-3 yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "E-commerce, Financial services",
-   "url": "https://in.linkedin.com/jobs/view/digital-product-and-service-design-consultant-at-infosys-4472306309",
-   "note": "",
-   "firstSeen": "2026-11-05"
-  },
-  {
-   "title": "Senior Product Designer",
-   "company": "Loop",
-   "portal": "LinkedIn",
-   "city": "Bengaluru",
-   "posted": "2026-11-11",
-   "exp": "4+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Healthcare",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-loop-4489961249",
-   "note": "Hybrid",
-   "firstSeen": "2026-11-12"
-  },
-  {
-   "title": "Senior Product Designer",
-   "company": "SOTI",
-   "portal": "LinkedIn",
-   "city": "Gurgaon",
-   "posted": "2026-11-11",
-   "exp": "6+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Senior",
-   "domain": "Enterprise Software",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-soti-4489974511",
-   "note": "Hybrid",
-   "firstSeen": "2026-11-12"
-  },
-  {
-   "title": "Lead Product Designer",
-   "company": "CarDekho Group",
-   "portal": "LinkedIn",
-   "city": "Gurgaon",
-   "posted": "2026-11-11",
-   "exp": "8–14+ yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Lead",
-   "domain": "E-commerce",
-   "url": "https://in.linkedin.com/jobs/view/lead-product-designer-at-cardekho-group-4489969087",
-   "note": "",
-   "firstSeen": "2026-11-12"
-  },
-  {
-   "title": "Director of Product Design",
-   "company": "Kwan Ventures",
-   "portal": "LinkedIn",
-   "city": "Delhi",
-   "posted": "2026-11-11",
-   "exp": "8–15 yrs",
-   "payMinL": null,
-   "payMaxL": null,
-   "level": "Staff",
-   "domain": "AI",
-   "url": "https://in.linkedin.com/jobs/view/director-of-product-design-at-kwan-ventures-4489034004",
-   "note": "",
-   "firstSeen": "2026-11-12"
   },
   {
    "title": "Sr Product Designer",
@@ -7704,6 +7554,21 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
+   "title": "Senior Product Designer",
+   "company": "CloudSEK",
+   "portal": "Wellfound",
+   "city": "Bengaluru",
+   "posted": "2026-10-27",
+   "exp": "",
+   "payMinL": null,
+   "payMaxL": null,
+   "level": "Senior",
+   "domain": "B2B",
+   "url": "https://wellfound.com/jobs/4897682-senior-product-designer",
+   "note": "In office",
+   "firstSeen": "2026-12-18"
+  },
+  {
    "title": "Senior UX Designer (Full-stack - UI, UX and Research)",
    "company": "talentxo",
    "portal": "Wellfound",
@@ -7794,7 +7659,7 @@ window.RADAR = {
    "firstSeen": "2026-11-06"
   },
   {
-   "title": "Senior Product UX/UI Designer (6 years of experience)",
+   "title": "Senior AI Product Designer (UX/UI) - (5+ Years of Experience)",
    "company": "SciSpace",
    "portal": "Wellfound",
    "city": "Bengaluru",
@@ -7803,7 +7668,7 @@ window.RADAR = {
    "payMinL": 34,
    "payMaxL": 50,
    "level": "Senior",
-   "domain": "B2B",
+   "domain": "AI",
    "url": "https://wellfound.com/jobs/73636-senior-product-ux-ui-designer-6-years-of-experience",
    "note": "In office",
    "firstSeen": "2026-10-24"
@@ -7874,7 +7739,7 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Delhi",
    "posted": "2026-10-20",
-   "exp": "4 years of exp",
+   "exp": "4 years",
    "payMinL": 12,
    "payMaxL": 18,
    "level": "Mid",
@@ -8429,13 +8294,13 @@ window.RADAR = {
    "portal": "Wellfound",
    "city": "Mumbai",
    "posted": "2026-09-22",
-   "exp": "1 yr",
+   "exp": "1 year",
    "payMinL": 1.8,
    "payMaxL": 3,
    "level": "Mid",
    "domain": "B2C",
    "url": "https://wellfound.com/jobs/4754617-ui-ux-designer",
-   "note": "In office",
+   "note": "In office Mumbai",
    "firstSeen": "2026-11-06"
   },
   {
